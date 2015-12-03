@@ -22,3 +22,7 @@
 http://se.mathworks.com/help/vision/ug/stereo-camera-calibrator-app.html?refresh=true   
 * Type: cameraCalibrator   
 http://se.mathworks.com/help/vision/ug/single-camera-calibrator-app.html
+
+## Python way to do it
+*tuturial:  
+http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html
