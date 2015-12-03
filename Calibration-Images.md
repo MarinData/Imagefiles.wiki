@@ -15,3 +15,10 @@
 ### Excentric camera parameters
 * Distance between to cameras
 * Distance between camera and checkerboard.
+
+
+## Matlab app calculates it automaticaly
+* Type: stereoCameraCalibrator  
+http://se.mathworks.com/help/vision/ug/stereo-camera-calibrator-app.html?refresh=true   
+* Type: cameraCalibrator   
+http://se.mathworks.com/help/vision/ug/single-camera-calibrator-app.html
